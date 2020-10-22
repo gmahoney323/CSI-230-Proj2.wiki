@@ -49,3 +49,10 @@ First push to github
 ## 5:59pm
 * script now correctly update's the user's password to the temporary password if the user already exists on the system
   * previously, a new password was only generated for users that did not already exist.
+
+## 6:09pm
+* added professor's name into emails.txt
+* added final comments
+
+## 6:10pm
+* Done.
