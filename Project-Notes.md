@@ -13,4 +13,11 @@ First push to github
  * `<mail.sh>` is the driver script that sends the emails
  * `<emails.txt>` contains a list of the users to email, current contains 2 fake emails and the school email
 
+## 11:41am
+* added a new function, getUsername()
+ * renamed old getUsername() to listUsername()
+ * get username now gets a specified username at a given line
+ * listUsername just lists all the usernames
+ * sed https://stackoverflow.com/questions/6022384/bash-tool-to-get-nth-line-from-a-file/6022431
+
 
