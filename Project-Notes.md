@@ -5,21 +5,26 @@ mail.sh
 * added check to see if root, reused the code for this from the hostlookup assignment
  * also reused code for reading from a file
 * divided each part of the email for loop into its own function for ease of access and debugging
- * getUsername(), createRandomPassword()
+ * `getUsername()`, `createRandomPassword()`
 * learned openssl rand from https://www.howtogeek.com/howto/30184/10-ways-to-generate-a-random-password-from-the-command-line/
- * tr removes special characters like `</>` that are not accepted in most passwords
+ * tr removes special characters like `/` that are not accepted in most passwords
 First push to github
-*  includes `<mail.sh>` and `<emails.txt>`
- * `<mail.sh>` is the driver script that sends the emails
- * `<emails.txt>` contains a list of the users to email, current contains 2 fake emails and the school email
+*  includes `mail.sh` and `emails.txt`
+ * `mail.sh` is the driver script that sends the emails
+ * `emails.txt` contains a list of the users to email, current contains 2 fake emails and the school email
 
 ## 11:41am
-* added a new function, getUsername()
- * renamed old getUsername() to listUsername()
+* added a new function, `getUsername()`
+ * renamed old `getUsername()` to `listUsername()`
  * get username now gets a specified username at a given line
- * listUsername just lists all the usernames
+ * `listUsername()` just lists all the usernames
  * sed https://stackoverflow.com/questions/6022384/bash-tool-to-get-nth-line-from-a-file/6022431
 * added CSI230 group to popvm
 * made a snapshot in vm before creating any users so that getting rid of them would be easier
 
-
+## 12:06pm
+* added new function `createUser()`
+* takes two parameters, usern and pass
+* creates a new user with username `usern` and password `pass`
+ * user will have a home directory and default shell of /bin/bash
+* have yet to implement the emailing of users or password reset
