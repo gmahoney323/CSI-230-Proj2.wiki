@@ -19,5 +19,7 @@ First push to github
  * get username now gets a specified username at a given line
  * listUsername just lists all the usernames
  * sed https://stackoverflow.com/questions/6022384/bash-tool-to-get-nth-line-from-a-file/6022431
+* added CSI230 group to popvm
+* made a snapshot in vm before creating any users so that getting rid of them would be easier
 
 
