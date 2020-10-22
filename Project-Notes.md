@@ -32,4 +32,12 @@ First push to github
 
 ## 1:04pm
 * `createUser()` now properly creates a user with all the given parameters
-* 
+
+## 5:09pm
+* used google's smtp server to properly set up email
+  * Users will be emailed their temporary passwords which will be used to login for a password reset
+    * used this source to figure out how to pipe the password into chpasswd: https://stackoverflow.com/questions/2150882/how-to-automatically-add-user-account-and-password-with-a-bash-script
+* used `chage -d 0` to make it so user is immediately prompted to change their password
+* added a while loop at the bottom of the script
+  * this for loop reads through the entire file, and executes `createUser()` for each username given
+  * I specifically made most of the functions in this program operate off of one line in the file for modularity. It also makes it easy to loop over every line in the file.
