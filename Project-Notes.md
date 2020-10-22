@@ -29,3 +29,7 @@ First push to github
  * user will have a home directory and default shell of /bin/bash
 * checks if user exists https://stackoverflow.com/questions/14810684/check-whether-a-user-exists#:~:text=user%20infomation%20is%20stored%20in,%22no%20such%20user%22%20message.&text=Login%20to%20the%20server.
 * have yet to implement the emailing of users or password reset
+
+## 1:04pm
+* `createUser()` now properly creates a user with all the given parameters
+* 
