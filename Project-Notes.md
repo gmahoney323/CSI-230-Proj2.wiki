@@ -41,3 +41,8 @@ First push to github
 * added a while loop at the bottom of the script
   * this for loop reads through the entire file, and executes `createUser()` for each username given
   * I specifically made most of the functions in this program operate off of one line in the file for modularity. It also makes it easy to loop over every line in the file.
+
+## 5:31pm
+* set up the flag `-f` for mail.sh rather than using the constant `$filename`
+  * this also checks to see if the file being input actually exists
+  * used code from the hostlookup assignment to check whether or not a file exists, as well as the arguments for `./mail.sh`
